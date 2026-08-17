@@ -1,0 +1,7 @@
+model:
+  family: qwen3_5
+  size: 7B
+  name_or_path: Qwen3.5-7B-Base
+  semantic_init: true
+  semantic_embedding: embed_init_stay_7B.pt
+  validation_status: compatible_custom_backbone_not_formally_validated

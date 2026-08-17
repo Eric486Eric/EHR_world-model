@@ -1,0 +1,7 @@
+model:
+  family: qwen3_5
+  size: 2B
+  name_or_path: Qwen3.5-2B-Base
+  semantic_init: true
+  semantic_embedding: embed_init_stay_2B.pt
+  validation_status: compatible_not_formally_validated

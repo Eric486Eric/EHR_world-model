@@ -1,0 +1,21 @@
+recipe:
+  name: stage1_clean_teacher_forcing
+  stage: stage1
+  flags:
+    - dx_not_in_stream
+    - no_wandb
+  arguments:
+    sample_by: stay
+    block: 4096
+    max_bs: 64
+    token_budget: 6144
+    steps: 16000
+    warmup: 800
+    lr: 0.00005
+    lambda_dt: 0.25
+    dx_pool: tied
+    dx_agg: mean
+    dx_pool_weight: 0.033
+    eval_interval: 500
+    patience: 6
+    seed: 0

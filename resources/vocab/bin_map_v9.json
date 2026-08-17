@@ -1,0 +1,3195 @@
+{
+ "LAB:50912": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0.1,
+   30
+  ],
+  "valid_range_action": "missing",
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 56,
+  "censored_form": "<0.2",
+  "censored_dest": "lo",
+  "censored_measured": "56 cohort rows report '<0.2' in comments with a NULL valuenum; they belong in :lo. Before Phase I they were :missing."
+ },
+ "LAB:50971": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   1.0,
+   12
+  ],
+  "valid_range_action": "missing",
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 24,
+  "censored_form": ">10.0",
+  "censored_dest": "hi  -- LETHAL hyperkalaemia, was being filed as 'not measured'",
+  "censored_measured": "24 cohort rows report '>10.0' in comments with a NULL valuenum; they belong in :hi  -- LETHAL hyperkalaemia, was being filed as 'not measured'. Before Phase I they were :missing."
+ },
+ "LAB:50983": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   90,
+   200
+  ],
+  "valid_range_action": "missing"
+ },
+ "LAB:51006": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 106,
+  "censored_form": "<3",
+  "censored_dest": "lo",
+  "censored_measured": "106 cohort rows report '<3' in comments with a NULL valuenum; they belong in :lo. Before Phase I they were :missing."
+ },
+ "LAB:50902": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:51265": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 54,
+  "censored_form": "<5",
+  "censored_dest": "lo  -- severe thrombocytopenia, not a missing platelet count",
+  "censored_measured": "54 cohort rows report '<5' in comments with a NULL valuenum; they belong in :lo  -- severe thrombocytopenia, not a missing platelet count. Before Phase I they were :missing."
+ },
+ "LAB:50882": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:50868": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:51222": {
+  "scheme": "clinical",
+  "unit": "g/dL",
+  "edges": [
+   7.0,
+   10.0
+  ],
+  "labels": [
+   "severe_anemia",
+   "anemia",
+   "mild_or_normal"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "source": "Transfusion trigger 7 g/dL (TRICC 1999 / TRISS 2014 restrictive strategy); 10 g/dL = classic liberal/anemia line.",
+  "replaces": "ref_range_3way, which was degenerate in this ICU cohort (lo 81.5% / normal 18.0% / hi 0.2%, H=0.722). Clinical edges give 2.8/43.9/53.0%, H=1.173 (+63%).",
+  "threshold_source": "7 and 10 g/dL are the RESTRICTIVE and LIBERAL transfusion triggers -- a decision scale, not a normality scale. The top bin is `mild_or_normal`, NOT `normal`: MEASURED, 67.0% of the values above 10 g/dL are still anaemic on the sex-specific reference range (>=12 F / >=13.5 M). Calling them normal was a false statement about 78,893 measurements.",
+  "note": "Haemoglobin (transfusion-decision scale)"
+ },
+ "LAB:51301": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 73,
+  "censored_form": "<0.1",
+  "censored_dest": "lo  -- severe leukopenia, not a missing white count",
+  "censored_measured": "73 cohort rows report '<0.1' in comments with a NULL valuenum; they belong in :lo  -- severe leukopenia, not a missing white count. Before Phase I they were :missing."
+ },
+ "LAB:51250": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:51277": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:50931": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   5,
+   2000
+  ],
+  "valid_range_action": "missing"
+ },
+ "LAB:50960": {
+  "scheme": "clinical",
+  "unit": "mg/dL",
+  "edges": [
+   1.8,
+   2.5
+  ],
+  "labels": [
+   "hypomagnesemia",
+   "normal",
+   "hypermagnesemia"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "source": "Hypomagnesemia < 1.8 mg/dL (~0.74 mmol/L), the usual ICU repletion trigger; hypermagnesemia > 2.5 mg/dL.",
+  "replaces": "ref_range_3way was degenerate (normal 91.4%, H=0.508). Clinical edges give 16.7/74.8/8.5%, H=1.050 (+107%)."
+ },
+ "LAB:50893": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:50970": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "LAB:51237": {
+  "scheme": "clinical",
+  "unit": "ratio",
+  "edges": [
+   1.2,
+   1.5
+  ],
+  "labels": [
+   "normal",
+   "mild_coag",
+   "coagulopathy"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "source": "INR > 1.2 abnormal; >= 1.5 = coagulopathy (bleeding-risk / liver-failure threshold).",
+  "replaces": "ref_range_3way put 69.6% of events in :hi (H=0.968) and :lo fired on 0.19%. Clinical edges give 29.3/29.7/39.9%, H=1.637 - the best-binned lab in the vocabulary.",
+  "note": "LAB:51274 (PT) is deleted; INR is the surviving coagulation-time token.",
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 4,
+  "censored_form": ">20.2",
+  "censored_dest": "coagulopathy  -- exsanguinating, was being filed as 'not measured'",
+  "censored_measured": "4 cohort rows report '>20.2' in comments with a NULL valuenum; they belong in :coagulopathy  -- exsanguinating, was being filed as 'not measured'. Before Phase I they were :missing."
+ },
+ "LAB:50861": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 977,
+  "censored_form": "<5",
+  "censored_dest": "normal  (an ALT below detection is a normal ALT)",
+  "censored_measured": "977 cohort rows report '<5' in comments with a NULL valuenum; they belong in :normal  (an ALT below detection is a normal ALT). Before Phase I they were :missing."
+ },
+ "LAB:50878": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 42,
+  "censored_form": "<5",
+  "censored_dest": "normal",
+  "censored_measured": "42 cohort rows report '<5' in comments with a NULL valuenum; they belong in :normal. Before Phase I they were :missing."
+ },
+ "LAB:50885": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 1373,
+  "censored_form": "<0.2",
+  "censored_dest": "normal  (a bilirubin below detection is a normal bilirubin)",
+  "censored_measured": "1373 cohort rows report '<0.2' in comments with a NULL valuenum; they belong in :normal  (a bilirubin below detection is a normal bilirubin). Before Phase I they were :missing."
+ },
+ "LAB:50863": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 7,
+  "censored_form": "<5",
+  "censored_dest": "lo",
+  "censored_measured": "7 cohort rows report '<5' in comments with a NULL valuenum; they belong in :lo. Before Phase I they were :missing."
+ },
+ "LAB:50813": {
+  "scheme": "ref_range_3way",
+  "edges": "row_ref_range",
+  "labels": [
+   "lo",
+   "normal",
+   "hi"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0.1,
+   30
+  ],
+  "valid_range_action": "missing"
+ },
+ "CHART:220045": {
+  "scheme": "clinical",
+  "valid_range": [
+   20,
+   300
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   60,
+   100.5
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "CHART:220210": {
+  "scheme": "clinical",
+  "edges": [
+   12,
+   22
+  ],
+  "labels": [
+   "bradypnea",
+   "normal",
+   "tachypnea"
+  ],
+  "extra_bins": [],
+  "threshold_source": "Upper edge is 22, NOT the textbook 20, ON PURPOSE: RR >= 22 is the qSOFA respiratory criterion, so `tachypnea` carries a sepsis-screening meaning rather than a purely statistical one. Lower edge 12 is the standard bradypnoea line."
+ },
+ "CHART:220277": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   95
+  ],
+  "labels": [
+   "hypoxia",
+   "low",
+   "normal"
+  ],
+  "extra_bins": [],
+  "threshold_source": "SpO2 < 90% is hypoxaemia -- the same point on the dissociation curve as PaO2 60 mmHg, which is the edge LAB:50821 already uses. 92% is an oxygenation TARGET, not a pathological threshold, and using it made this vocabulary define one state with two numbers. MEASURED (ICU): <90 1.9% / 90-94 17.0% / >=95 81.0%."
+ },
+ "CHART:220048": {
+  "scheme": "categorical_map",
+  "source_column": "value",
+  "normalise": "key = value.strip() ; NEVER strip the vocabulary side. Raw MIMIC values carry a TRAILING SPACE on 8 of 25 distinct values, incl. 'ST (Sinus Tachycardia) ' (101,008 rows) and '1st AV (First degree AV Block) ' (15,203).",
+  "edges": null,
+  "category_map": {
+   "sinus_or_paced": [
+    "SR (Sinus Rhythm)",
+    "ST (Sinus Tachycardia)",
+    "SB (Sinus Bradycardia)",
+    "V Paced",
+    "A Paced",
+    "AV Paced",
+    "JR (Junctional Rhythm)",
+    "SA (Sinus Arrhythmia)",
+    "WAP (Wandering atrial pacemaker)"
+   ],
+   "afib_or_arrhythmia": [
+    "AF (Atrial Fibrillation)",
+    "A Flut (Atrial Flutter)",
+    "1st AV (First degree AV Block)",
+    "LBBB (Left Bundle Branch Block)",
+    "RBBB (Right Bundle Branch Block)",
+    "3rd AV (Complete Heart Block)",
+    "2nd AV M2 (Second degree AV Block - Mobitz 2)",
+    "SVT (Supra Ventricular Tachycardia)",
+    "JT (Junctional Tachycardia)",
+    "MAT (Multifocal atrial tachycardia)",
+    "PAT (Paroxysmal Atrial Tachycardia)",
+    "2nd AV W-M1 (Second degree AV Block Wenckebach - Mobitz1)"
+   ],
+   "malignant": [
+    "VF (Ventricular Fibrillation)",
+    "VT (Ventricular Tachycardia)",
+    "Asystole",
+    "Idioventricular"
+   ]
+  },
+  "labels": [
+   "sinus_or_paced",
+   "afib_or_arrhythmia",
+   "malignant"
+  ],
+  "extra_bins": [],
+  "note": "Heart rhythm (3 clinical classes)",
+  "collapse_rationale": "15 EHR-specific rhythm labels -> 3 clinical classes for the top-20/3-tier rule. `malignant` (VF/VT/Asystole/Idioventricular) stays isolated on purpose: v8 could not express this AT ALL (trailing-space bug -> :other); folding it into a generic abnormal bucket would reintroduce that exact failure."
+ },
+ "CHART:220179": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   141
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   30,
+   300
+  ],
+  "valid_range_action": "missing"
+ },
+ "CHART:220180": {
+  "scheme": "clinical",
+  "edges": [
+   60,
+   91
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   10,
+   200
+  ],
+  "valid_range_action": "missing"
+ },
+ "CHART:220050": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   141
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   30,
+   300
+  ],
+  "valid_range_action": "missing"
+ },
+ "CHART:220051": {
+  "scheme": "clinical",
+  "edges": [
+   60,
+   91
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   10,
+   200
+  ],
+  "valid_range_action": "missing"
+ },
+ "VITAL:heartrate": {
+  "scheme": "clinical",
+  "valid_range": [
+   20,
+   300
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   60,
+   100.5
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "VITAL:sbp": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   141
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   30,
+   300
+  ],
+  "valid_range_action": "missing"
+ },
+ "VITAL:dbp": {
+  "scheme": "clinical",
+  "edges": [
+   60,
+   91
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   10,
+   200
+  ],
+  "valid_range_action": "missing"
+ },
+ "VITAL:resprate": {
+  "scheme": "clinical",
+  "edges": [
+   12,
+   22
+  ],
+  "labels": [
+   "bradypnea",
+   "normal",
+   "tachypnea"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "threshold_source": "Upper edge is 22, NOT the textbook 20, ON PURPOSE: RR >= 22 is the qSOFA respiratory criterion, so `tachypnea` carries a sepsis-screening meaning rather than a purely statistical one. Lower edge 12 is the standard bradypnoea line."
+ },
+ "VITAL:o2sat": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   95
+  ],
+  "labels": [
+   "hypoxia",
+   "low",
+   "normal"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "threshold_source": "SpO2 < 90% is hypoxaemia -- the same point on the dissociation curve as PaO2 60 mmHg, which is the edge LAB:50821 already uses. 92% is an oxygenation TARGET, not a pathological threshold, and using it made this vocabulary define one state with two numbers. MEASURED (ICU): <90 1.9% / 90-94 17.0% / >=95 81.0%."
+ },
+ "VITAL:pain": {
+  "scheme": "clinical",
+  "edges": [
+   1,
+   4
+  ],
+  "labels": [
+   "none",
+   "mild",
+   "moderate_or_severe"
+  ],
+  "searchsorted_side": "right (0->none, 1-3->mild, 4-6->mod, 7-10->severe)",
+  "value_parser_ordered": [
+   [
+    "missing",
+    "^$"
+   ],
+   [
+    "numeric",
+    "^\\.?\\d+(\\.\\d+)?$ -> float(s)"
+   ],
+   [
+    "numeric_over10",
+    "^(\\d+(\\.\\d+)?)\\s*/\\s*10$ -> float(group1)"
+   ],
+   [
+    "numeric_range",
+    "^(\\d+)\\s*-\\s*(\\d+)$ -> midpoint"
+   ],
+   [
+    "unassessable",
+    "UNABLE|\\bUTA\\b|\\bUTR\\b|^U/?A$|^U$|ASLEEP|SLEEP|SEDAT|INTUB|\\bETT\\b|VENT|TRACH|NONVERBAL|NON-VERBAL|CONFUS|DEMENT|UNRESPONS|UNCOOP|NOT ABLE|REFUS|DENIES"
+   ],
+   [
+    "missing",
+    ".*"
+   ]
+  ],
+  "parser_semantics": "ordered, applied to raw.strip() (regexes case-insensitive / matched on .upper()). ed.vitalsign.pain is VARCHAR - v8's TRY_CAST(... AS DOUBLE)+dropna silently destroys every non-numeric value.",
+  "range_clip": [
+   0,
+   10
+  ],
+  "extra_bins": [
+   "unassessable",
+   "missing"
+  ],
+  "measured": "81,588 cohort rows / 57,473 non-null. numeric 49,533 (incl. 872 'N/10' strings and 143 'a-b' ranges rescued); unassessable 6,936 (12.07% of non-null, 1,776 patients); missing 24,115; unparsed text 1,004. Bins: none 62.4% / mild 8.4% / mod 13.6% / severe 15.6%."
+ },
+ "VITAL:temperature": {
+  "scheme": "clinical",
+  "unit": "degF",
+  "unit_normalize": {
+   "rule": "if value < 50.0: value = value * 9.0/5.0 + 32.0",
+   "apply_order": 1,
+   "reason": "ED wide tables carry no unit column. 558 readings (540 vitalsign + 18 triage, 127 patients) are on the degC scale. Observed degC max = 40.4; observed degF min = 80.4. The interval [40.5, 50.0) is empty, so 50.0 separates the two scales with zero ambiguity. Restores the rule that bin_map v3-v6 carried and v7 deleted."
+  },
+  "valid_range": [
+   80.0,
+   110.0
+  ],
+  "valid_range_action": "missing",
+  "valid_range_apply_order": 2,
+  "edges": [
+   96.8,
+   100.4
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "fever"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "TRIAGE:acuity": {
+  "scheme": "esi_3way",
+  "edges": [
+   3,
+   4
+  ],
+  "labels": [
+   "esi1-2",
+   "esi3",
+   "esi4-5"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "TRIAGE:heartrate": {
+  "scheme": "clinical",
+  "valid_range": [
+   20,
+   300
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   60,
+   100.5
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "TRIAGE:sbp": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   141
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   30,
+   300
+  ],
+  "valid_range_action": "missing"
+ },
+ "TRIAGE:dbp": {
+  "scheme": "clinical",
+  "edges": [
+   60,
+   91
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   10,
+   200
+  ],
+  "valid_range_action": "missing"
+ },
+ "TRIAGE:resprate": {
+  "scheme": "clinical",
+  "edges": [
+   12,
+   22
+  ],
+  "labels": [
+   "bradypnea",
+   "normal",
+   "tachypnea"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "threshold_source": "Upper edge is 22, NOT the textbook 20, ON PURPOSE: RR >= 22 is the qSOFA respiratory criterion, so `tachypnea` carries a sepsis-screening meaning rather than a purely statistical one. Lower edge 12 is the standard bradypnoea line."
+ },
+ "TRIAGE:o2sat": {
+  "scheme": "clinical",
+  "edges": [
+   90,
+   95
+  ],
+  "labels": [
+   "hypoxia",
+   "low",
+   "normal"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "threshold_source": "SpO2 < 90% is hypoxaemia -- the same point on the dissociation curve as PaO2 60 mmHg, which is the edge LAB:50821 already uses. 92% is an oxygenation TARGET, not a pathological threshold, and using it made this vocabulary define one state with two numbers. MEASURED (ICU): <90 1.9% / 90-94 17.0% / >=95 81.0%."
+ },
+ "TRIAGE:temperature": {
+  "scheme": "clinical",
+  "unit": "degF",
+  "unit_normalize": {
+   "rule": "if value < 50.0: value = value * 9.0/5.0 + 32.0",
+   "apply_order": 1,
+   "reason": "same as VITAL:temperature"
+  },
+  "valid_range": [
+   80.0,
+   110.0
+  ],
+  "valid_range_action": "missing",
+  "valid_range_apply_order": 2,
+  "edges": [
+   96.8,
+   100.4
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "fever"
+  ],
+  "extra_bins": [
+   "missing"
+  ]
+ },
+ "TRIAGE:pain": {
+  "scheme": "clinical",
+  "edges": [
+   1,
+   4
+  ],
+  "labels": [
+   "none",
+   "mild",
+   "moderate_or_severe"
+  ],
+  "searchsorted_side": "right",
+  "value_parser_ordered": "identical to VITAL:pain (shared parser)",
+  "range_clip": [
+   0,
+   10
+  ],
+  "range_clip_note": "MANDATORY here: 610 cohort TRIAGE values exceed 10 (601 of them are exactly 13.0, plus 20.0 x4, 12.0 x2, 11.0, 100.0). v8 has no range check and stamps all 610 as :severe.",
+  "extra_bins": [
+   "unassessable",
+   "missing"
+  ],
+  "measured": "17,155 cohort rows / 16,153 non-null. numeric 15,063 (incl. 2 'N/10' + 25 ranges rescued); unassessable 960 (5.94% of non-null, 755 patients); missing 1,002. Bins: none 44.9% / mild 7.1% / mod 15.0% / severe 33.0%."
+ },
+ "OUTPUT:226588": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   20,
+   50
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (v8: [15,40] on the zero-inflated distribution)",
+  "measured": "19,202 cohort rows / 719 patients (GU Irrigant Volume). zeros 3,963 (20.6%), which are 62.4% of v8's :low. New: zero 20.6% / low 14.7% / mid 37.9% / high 26.7%; H 1.584 -> 1.916 bits."
+ },
+ "OUTPUT:227510": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   15,
+   70
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (the v8 edges [5,40] were tertiles of the zero-inflated distribution)",
+  "measured": "9,998 cohort rows / 799 patients. zeros 2,846 (28.5%) - the worst zero-inflation of all 8 OUTPUT items - and they are 96.9% of v8's :low bin. New: zero 28.5% / low 22.7% / mid 24.0% / high 24.8%; H 1.579 -> 1.995 bits.",
+  "clinical_note": "TF Residual = 0 means the gastric feed is being absorbed (feeding tolerated); it is a clinically distinct state from a 30 mL residual, not the bottom of a continuum."
+ },
+ "OUTPUT:226599": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   20,
+   50
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (v8: [20,50] on the zero-inflated distribution)",
+  "measured": "6,314 cohort rows / 366 patients (Chest Tube 1). zeros 435 (6.9%), 23.7% of v8's :low. New: zero 6.9% / low 22.1% / mid 36.1% / high 34.9%; H 1.579 -> 1.808 bits.",
+  "clinical_note": "a chest tube draining exactly 0 mL is a tube that can be pulled; v8 puts it in the same token as one draining 14 mL."
+ },
+ "OUTPUT:226575": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   100,
+   200
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values, ROUNDED. v8's lower edge was the raw un-rounded empirical quantile 76.135.",
+  "measured": "3,191 cohort rows / 433 patients (Nasogastric). zeros 374 (11.7%), 35.2% of v8's :low. New: zero 11.7% / low 22.3% / mid 29.6% / high 36.4%; H 1.581 -> 1.896 bits."
+ },
+ "OUTPUT:226576": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   100,
+   200
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (v8: [50,150])",
+  "measured": "2,604 cohort rows / 681 patients (Oral Gastric). zeros 358 (13.7%), 59.4% of v8's :low. New: zero 13.7% / low 26.9% / mid 28.8% / high 30.6%; H 1.546 -> 1.943 bits."
+ },
+ "OUTPUT:226580": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   200,
+   400
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (unchanged numerically from v8; only the :zero bypass is new)",
+  "measured": "1,754 cohort rows / 303 patients (Jackson Pratt 1). zeros 79 (4.5%), 13.8% of v8's :low. New: zero 4.5% / low 28.1% / mid 28.6% / high 38.9%; H 1.573 -> 1.762 bits."
+ },
+ "OUTPUT:226579": {
+  "scheme": "quantile_3way_zero",
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "edges": [
+   150,
+   325
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "edges_note": "tertiles of the NON-ZERO values (v8: [150,300])",
+  "measured": "1,507 cohort rows / 402 patients (Chest Tube 2). zeros 70 (4.6%), 14.1% of v8's :low. New: zero 4.6% / low 28.4% / mid 34.9% / high 32.1%; H 1.558 -> 1.778 bits."
+ },
+ "PROC:225402": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:225752": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:225792": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:221214": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:224263": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:229351": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:227194": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:224264": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:225432": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "PROC:221217": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ]
+ },
+ "MICRO:URINE CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:Blood Culture, Routine": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:RESPIRATORY CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:GRAM STAIN": {
+  "scheme": "gram_stain_comments",
+  "source_column": "comments",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "rules_ordered": [
+   [
+    "neg",
+    "NO\\s+(MICRO)?ORGANISMS?\\s+SEEN"
+   ],
+   [
+    "pos",
+    ".*"
+   ]
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Gram stain (neg/pos, matching the rest of MICRO)",
+  "collapse_rationale": "8 morphology categories -> neg/pos for the 2/3-tier rule. 'indeterminate' rows -> missing (cannot be called); every positive morphology (clusters/pairs/rods/yeast/polymicrobial/contaminated) collapses to `pos` -- the morphology detail is still visible in MICRO_ORG for cultures that grow."
+ },
+ "MICRO:WOUND CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:FLUID CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:MRSA SCREEN": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:ANAEROBIC CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:TISSUE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:FUNGAL CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:C. difficile PCR": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:ACID FAST CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:ACID FAST SMEAR": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:Aerobic Bottle Gram Stain": {
+  "scheme": "identity",
+  "source_column": "comments",
+  "edges": null,
+  "labels": [
+   "pos"
+  ],
+  "rules_ordered": [
+   [
+    "pos_gpc_clusters",
+    "GRAM POSITIVE COCC.{0,30}CLUSTER"
+   ],
+   [
+    "pos_gpc_pairs_chains",
+    "GRAM POSITIVE COCC.{0,30}(CHAIN|PAIR)"
+   ],
+   [
+    "pos_gnr",
+    "GRAM NEGATIVE ROD|GRAM NEGATIVE COCCOBACIL"
+   ],
+   [
+    "pos_gpr",
+    "GRAM POSITIVE ROD|GRAM POSITIVE BACIL"
+   ],
+   [
+    "pos_yeast",
+    "BUDDING YEAST|YEAST|FUNGAL ELEMENT"
+   ],
+   [
+    "pos_unspec",
+    ".*"
+   ]
+  ],
+  "note": "this is the earliest bacteraemia signal in the ICU, 12-48h ahead of speciation. v8 labels all 1,851 of them ':neg' - the sign is inverted.",
+  "collapse_rationale": "no_neg_bin item (only fires when organisms are seen in the bottle) -- 6 morphology categories collapse to a single `pos` identity token."
+ },
+ "MICRO:Anaerobic Bottle Gram Stain": {
+  "scheme": "identity",
+  "source_column": "comments",
+  "edges": null,
+  "labels": [
+   "pos"
+  ],
+  "rules_ordered": [
+   [
+    "pos_gpc_clusters",
+    "GRAM POSITIVE COCC.{0,30}CLUSTER"
+   ],
+   [
+    "pos_gpc_pairs_chains",
+    "GRAM POSITIVE COCC.{0,30}(CHAIN|PAIR)"
+   ],
+   [
+    "pos_gnr",
+    "GRAM NEGATIVE ROD|GRAM NEGATIVE COCCOBACIL"
+   ],
+   [
+    "pos_gpr",
+    "GRAM POSITIVE ROD|GRAM POSITIVE BACIL"
+   ],
+   [
+    "pos_yeast",
+    "BUDDING YEAST|YEAST|FUNGAL ELEMENT"
+   ],
+   [
+    "pos_unspec",
+    ".*"
+   ]
+  ],
+  "note": "Anaerobic Bottle Gram Stain",
+  "collapse_rationale": "no_neg_bin item (only fires when organisms are seen in the bottle) -- 6 morphology categories collapse to a single `pos` identity token."
+ },
+ "MICRO:CMV Viral Load": {
+  "scheme": "pcr_qualitative",
+  "source_column": "comments",
+  "edges": null,
+  "labels": [
+   "not_detected",
+   "detected",
+   "indeterminate"
+  ],
+  "rules_ordered": [
+   [
+    "not_detected",
+    "CMV DNA NOT DETECTED|NOT DETECTED"
+   ],
+   [
+    "detected",
+    "\\bDETECTED\\b"
+   ],
+   [
+    "indeterminate",
+    ".*"
+   ]
+  ],
+  "semantics": "NOT a growth model. CMV Viral Load is a quantitative PCR whose result lives in comments; org_name is empty on 100% of rows. The NOT-DETECTED rule MUST be tested before the DETECTED rule (substring trap).",
+  "quantitative_binning": "NOT POSSIBLE and deliberately not attempted: every numeric string in the comments is assay-range boilerplate ('LINEAR RANGE OF QUANTIFICATION: 137 IU/ML - 9,100,000 IU/ML', 'DETECTION RANGE: 600 - 100,000 COPIES/ML'), and all 34 detected results read 'CMV DNA DETECTED, LESS THAN 137 IU/ML' - the measured value itself is de-identified. A quantitative scheme would have zero variance.",
+  "measured": "1,353 cohort specimens: not_detected 1,222 (90.3%, 191 patients) / detected 34 (2.5%, 10 patients) / indeterminate(redacted) 97 (7.2%). org_name positivity 0/1,353 in cohort, 0/16,396 on the full database."
+ },
+ "MICRO:FECAL CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:CAMPYLOBACTER CULTURE": {
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "_conventions": {
+  "_note": "'_'开头键是全局约定,非item条目,下游遍历须跳过。",
+  "searchsorted_side": "right; upper bound INCLUSIVE is the project standard (REPORT §3) — every 'edges' upper value is therefore set half a reporting step ABOVE the clinical bound (HR 100.5, pH 7.455, pCO2 45.5, pO2 100.5, BE 2.05, MAP 100.5). extreme/panic are bypass bins evaluated AFTER valid_range.",
+  "extra_bins": {
+   "extra_bins": "':missing' EXISTS ONLY ON THE ED WIDE TABLES (VITAL:*, TRIAGE:*), where a row is a complete timepoint record and a NULL cell genuinely means 'not measured' (triage 3.35-10.81% null, vitalsign 4.80-46.56% null). It DOES NOT EXIST on the ICU LONG tables (chartevents / outputevents / labevents): those are event streams - a measurement token exists BECAUSE the measurement happened - so ':missing' is a property of a TIME GRID, not of an event, and it is 0 rows on every CHART and OUTPUT item (verified: NULL valuenum = 0 on all 11 CHART items, NULL value = 0 on all 8 OUTPUT items). All 18 dead CHART/OUTPUT ':missing' tokens are DELETED.",
+   "materialisation": "THE VOCABULARY DEFINES NO TIME GRID. Tokens are emitted at their own charttime; there is no hourly resampling, no LOCF/carry-forward, no imputation. Any downstream builder that introduces a time grid MUST first add a 'grid' block here (resolution, window, carry-forward horizon) and only then may it re-introduce ':missing' tokens - otherwise the grid would be an undeclared, unauditable modelling choice.",
+   "lab_missing": "LAB ':missing' is retained ONLY where it is reachable: it fires on rows with NULL valuenum (e.g. left-censored results whose value lives in the comments column). Where a LAB item has 0 NULL rows, its ':missing' must also be deleted.",
+   "deleted_dead_bins": {
+    "CHART_missing": [
+     "220045",
+     "220048",
+     "220050",
+     "220051",
+     "220052",
+     "220179",
+     "220180",
+     "220210",
+     "220277",
+     "220339",
+     "223835"
+    ],
+    "OUTPUT_missing": [
+     "226559",
+     "226575",
+     "226576",
+     "226579",
+     "226580",
+     "226588",
+     "226599",
+     "227510"
+    ],
+    "LAB_lo": [
+     "50861",
+     "50878",
+     "50885",
+     "51277",
+     "51003"
+    ]
+   }
+  },
+  "lab_ref_range": "逐行ref三分;K/Na/Glu/Cr/Lactate另有panic危急档(固定阈,见bin_map[item].panic):value超panic→critical_lo/hi,否则走ref三分(#6)",
+  "vital_extreme": "temp/HR/SBP/DBP有extreme旁路档(见bin_map[item].extreme):value超极端阈→severe_*/crisis,否则走clinical(#10);ICU/ED同阈(#10)",
+  "temperature_unit": "degF. Sources on the degC scale (ED wide tables; ICU itemid 223762) MUST be converted: value < 50 => value*9/5+32. Bins: hypothermia < 95F (35C) [extreme] | low 95-96.8F | normal 96.8-100.4F | fever 100.4-104F | hyperpyrexia >= 104F (40C). The convention text and the edge now agree; v7/v8 wrote 'true hypothermia <35C(95F) is in severe_hypothermia' but set the edge at 89.6F (32C).",
+  "heart_rate_binning": "临床[60,100]+极端<40/>150;三源同阈可pool",
+  "micro": {
+   "result": "per-test scheme; see each MICRO:* entry. Growth cultures keep neg/pos; gram stains and CMV DO NOT (see their own scheme).",
+   "organism": "菌种→MICRO_ORG:*(17类,#3)",
+   "resistance": "see bin_map['MICRO_RESIST'] (explicit AST rules; CRE and MDR deleted).",
+   "organism_map": "org_name子串→类:ESCHERICHIA COLI→Ecoli;STAPH AUREUS→Saureus(+MRSA若METHICILLIN RESISTANT);COAGULASE NEGATIVE/EPIDERMIDIS→CoNS;KLEBSIELLA→Klebsiella;ENTEROCOCCUS→Enterococcus(+VRE若vanco-R);PSEUDOMONAS→Pseudomonas;YEAST/CANDIDA→Candida;MIXED→MixedFlora;CORYNEBACTER/DIPHTHEROID→Corynebacterium;余→OtherOrganism",
+   "contamination": "CoNS / Corynebacterium / MixedFlora remain flagged likely-contaminant (unchanged from v8).",
+   "normalise": "NORM(s) = re.sub(r'\\s+',' ', s.strip().upper()) applied to org_name AND comments BEFORE any rule is tested",
+   "specimen_drop_list": {
+    "90760": {
+     "org_name": "CANCELLED",
+     "action": "DROP_SPECIMEN",
+     "note": "emit NO MICRO:<test> token and NO MICRO_ORG token for this micro_specimen_id"
+    },
+    "80265": {
+     "org_name": "2ND ISOLATE",
+     "action": "DROP_ROW",
+     "note": "administrative sentinel; keep the specimen"
+    },
+    "90855": {
+     "org_name": "POSITIVE",
+     "action": "ROUTE_TO_TEST_RESULT",
+     "target": "MICRO:<test_name>:pos",
+     "note": "C. difficile PCR / toxin assay result, NOT an organism -> never emit MICRO_ORG"
+    },
+    "90856": {
+     "org_name": "NEGATIVE",
+     "action": "ROUTE_TO_TEST_RESULT",
+     "target": "MICRO:<test_name>:neg"
+    }
+   },
+   "organism_map_ordered": [
+    [
+     "Saureus",
+     "STAPHYLOCOCCUS AUREUS|STAPH AUREUS|S\\.? AUREUS"
+    ],
+    [
+     "CoNS",
+     "^STAPHYLOCOCCUS(?!.*AUREUS)|COAGULASE NEGATIVE|^STAPH\\b(?!.*AUREUS)"
+    ],
+    [
+     "Klebsiella",
+     "KLEBSIELLA|RAOULTELLA"
+    ],
+    [
+     "Cdifficile",
+     "CLOSTRIDIUM DIFFICILE|CLOSTRIDIOIDES DIFFICILE"
+    ],
+    [
+     "Anaerobe",
+     "BACTEROIDES|PREVOTELLA|FUSOBACTERIUM|PEPTOSTREPTOCOCC|ANAEROBIC|PROPIONIBACTERIUM|CUTIBACTERIUM|CLOSTRIDIUM|VEILLONELLA|ACTINOMYCES"
+    ],
+    [
+     "StrepOther",
+     "STREPTOCOCC"
+    ],
+    [
+     "Ecoli",
+     "ESCHERICHIA"
+    ],
+    [
+     "Enterococcus",
+     "ENTEROCOCC"
+    ],
+    [
+     "Pseudomonas",
+     "PSEUDOMONAS"
+    ],
+    [
+     "Stenotrophomonas",
+     "STENOTROPHOMONAS|XANTHOMONAS"
+    ],
+    [
+     "Proteus",
+     "PROTEUS"
+    ],
+    [
+     "Enterobacter",
+     "ENTEROBACTER(?!IACEAE)"
+    ],
+    [
+     "Serratia",
+     "SERRATIA"
+    ],
+    [
+     "Mycobacterium",
+     "ACIDFAST|ACID FAST|MYCOBACTERI"
+    ],
+    [
+     "Candida",
+     "CANDIDA|YEAST|CRYPTOCOCC"
+    ],
+    [
+     "Virus",
+     "INFLUENZA|RESPIRATORY SYNCYTIAL|\\bRSV\\b|HERPES SIMPLEX|PARAINFLUENZA|ADENOVIRUS|RHINOVIRUS|METAPNEUMOVIRUS|CORONAVIRUS|VIRAL|VIRUS"
+    ],
+    [
+     "Corynebacterium",
+     "CORYNEBACTER|DIPHTHEROID"
+    ],
+    [
+     "MixedFlora",
+     "MIXED"
+    ],
+    [
+     "MorphGramNeg",
+     "GRAM NEGATIVE"
+    ],
+    [
+     "MorphGramPos",
+     "GRAM POSITIVE"
+    ],
+    [
+     "OtherOrganism",
+     ".*"
+    ]
+   ],
+   "organism_map_semantics": "FIRST MATCH WINS on NORM(org_name). Order is semantic: Cdifficile before Anaerobe (C. difficile IS a clostridium); Anaerobe before StrepOther (PEPTOSTREPTOCOCCUS contains 'STREPTOCOCC'); the anchored StrepPneumo before the generic StrepOther; Morph* last, since no species name contains 'GRAM NEGATIVE'. Reordering this list changes what the tokens mean. Measured on the cohort: OtherOrganism falls from 20.8% of isolates to 2.8%.",
+   "ordering_traps": {
+    "Klebsiella_before_StrepPneumo": "KLEBSIELLA PNEUMONIAE = 9,267 rows vs STREPTOCOCCUS PNEUMONIAE = 326 (28:1). A bare PNEUMONIAE rule ahead of KLEBSIELLA steals 9,267 rows.",
+    "StrepPneumo_full_string_only": "^STREPTOCOCCUS PNEUMONIAE$ anchored. A bare STREPTOCOCCUS rule would swallow BETA STREPTOCOCCUS GROUP B (324) and VIRIDANS STREPTOCOCCI (317), which are NOT pneumococcus.",
+    "CoNS_after_Saureus_and_anchored": "CoNS must run AFTER Saureus and must be anchored to the STAPHYLOCOCCUS prefix + NOT AUREUS. Anchoring recovers CAPITIS(179)/LUGDUNENSIS(112)/HOMINIS(88)/HAEMOLYTICUS(46)/AURICULARIS(17)/SAPROPHYTICUS(14)/XYLOSUS(11) etc.",
+    "no_bare_HOMINIS": "A bare HOMINIS substring wrongly catches BLASTOCYSTIS HOMINIS (10) and MYCOPLASMA HOMINIS (4).",
+    "Enterobacter_not_Enterobacteriaceae": "ENTEROBACTER(?!IACEAE) - the family name is not the genus."
+   },
+   "organism_map_cut_for_top20": [
+    "Acinetobacter",
+    "Aspergillus",
+    "Citrobacter",
+    "Haemophilus",
+    "Lactobacillus",
+    "Moraxella",
+    "Morganella",
+    "StrepPneumo"
+   ],
+   "test_name_lookup": "MICRO:<key> matches microbiologyevents rows on test_name.STRIP(), never on an exact string compare. MEASURED: 'Legionella Urinary Antigen ' ships with a trailing space (len 27); an exact match finds 0 of its 1,070 rows and the item is dead on arrival. A trailing space is how v8 sent VF to :other. The item KEY carries no trailing space -- a token name with one is a landmine downstream -- so the strip lives here, in the lookup."
+  },
+  "mi_split": {
+   "ref_file": "mi_split_v9.json",
+   "rule": "Acute MI source ICD -> STEMI (I21.0-3 / 410.0-6) => PHECODE:411.2S; NSTEMI (I21.4 / 410.71 / 'subendocardial') => PHECODE:411.2N; other acute (incl. I23.x) => PHECODE:411.2. Measured NSTEMI:STEMI = 3.62:1. v8's table was INVERTED by a substring bug ('non-ST elevation' contains 'st elevation'; '(NSTEMI)' contains 'stemi').",
+   "old_chronic_note": "OLD/healed MI (412, I25.2, 429.79) is NOT an acute MI. It is routed through dx_history_routing_v9 (key 411.2) and emits PHECODE:411.2H -- background history -- like every other history concept. v9 originally swept it into the `acute_nos` catch-all, which made the FOREGROUND token PHECODE:411.2 75.4% patients who never had an acute MI. Post-routing it emits 282, not 1055."
+  },
+  "drug_buckets": {
+   "ref_file": "drug_buckets_v9.json",
+   "rule": "Intent (poisoning vs adverse-effect-at-therapeutic-dose) is decided at the **ICD** level, NOT the phecode level: phecode v1.2 DISCARDS the intent character, so the distinction is undecidable from a phecode. Measured: only 14.6% of these rows are real poisoning. v8 shipped all 33 drug phecodes as foreground 'poisoning' events."
+  },
+  "history_routing": {
+   "ref_file": "dx_history_routing_v9.json",
+   "n_phecodes": 93,
+   "rule": "history ICD -> PHECODE:<base>H (background). Keys whose base concept was cut in v9 are parked under `_dropped_targets` and must NOT be emitted.",
+   "n_dropped_targets": 12
+  },
+  "status_routing": {
+   "ref_file": "dx_status_routing.json"
+  },
+  "sepsis_reroute": "B1:R6521(severe sepsis w/ septic shock)建帧路由到994.21(septic shock)而非994.2",
+  "positioning": "生理-诊断观察模型:不纳入用药(prescriptions/inputevents)(#5);急重症用纯出院ICD,运行定义(Sepsis-3/KDIGO/Berlin)留后续(#7)",
+  "ignore_tokens_source": "训练用ignore_tokens.json(从ignore_loss列派生)",
+  "known_limits": "偏侧/亚部位塌缩接受(#8);罕见重症作背景(#9);见ADVISOR_REPORT",
+  "new_measurements_v8": {
+   "added": [
+    "LAB:51003",
+    "LAB:50820",
+    "LAB:50818",
+    "LAB:50821",
+    "LAB:50802",
+    "CHART:GCStotal",
+    "CHART:223835",
+    "CHART:220339",
+    "LAB:50862",
+    "CHART:220052"
+   ],
+   "deferred": {
+    "BNP": "NTproBNP labitem 50963",
+    "CK": "50910/50911"
+   },
+   "unavailable": {
+    "Procalcitonin": "MIMIC-IV labevents 无此项"
+   },
+   "note": "补危重症核心生理测量(SOFA/P-F比原料);troponin对应#1 STEMI/NSTEMI;MAP重加v3删的220052;GCS为3分量派生总分;FiO2单位须建帧归一"
+  },
+  "value_pipeline": "MANDATORY order for every numeric item: (1) unit_normalize if the spec has it; (2) valid_range -> outside => 'missing'; (3) panic/extreme side-channel; (4) main edges. Steps 1 and 2 did not exist in v7/v8.",
+  "valid_range": "valid_range is checked FIRST, before extreme/panic bypass. Without it, analyzer artifacts (arterial-line flush: MAP up to 13,086 mmHg; BE -414) flow straight into the severe/critical tokens. Any item with a physically bounded range MUST carry one.",
+  "extreme_key": "The extreme side-channel key is ALWAYS 'edges'. v7/v8 used 'edges_F' for the two temperature items only (2 of 13), breaking any generic spec['extreme']['edges'] loop.",
+  "de_collinearity": "Applied consistently with the MCH/MCHC deletion (residual H = 0.760 / 1.099 bits): LAB:51274 (PT) is DELETED because H(INR|PT) = 0.078 bits over 110,800 paired specimens (98.8% same-bin, Pearson r = 0.9922). INR is kept over PT because INR is reagent-standardized while PT in seconds carries the cross-lab calibration drift the project avoids elsewhere. Hct/RBC vs Hgb (residual 0.365 / 0.427 bits) are the next candidates but are re-binned, not deleted.",
+  "dropped_items": {
+   "221216": "procedureevents 'X-ray', body part unspecified (575 ev / 423 pt) -- not attributable to a region, so not poolable into chest_xray. Dropped deliberately.",
+   "225457": "procedureevents 'Abdominal X-Ray' (193 ev / 154 pt) -- a different exam from a chest film; below the coverage floor for its own token. Dropped deliberately.",
+   "227487": "outputevents 'GU Irrigant Type' -- a categorical label, not a volume."
+  },
+  "merge_policy": "A 'merge' means ONE token whose source_itemids are the union of the family, with a derivation rule. It NEVER means 'keep one arm and delete the rest' -- that is an unremapped delete and it silently drops events (v9 shipped three: urine 46,675 events / 1,166 patients, peripheral IV 9,620 events, portable chest X-ray 1,669 events). Any item removed WITHOUT a remap target must be recorded in _conventions.dropped_items with a reason, so the drop is a decision.",
+  "dx_precedence": {
+   "ref_file": "dx_precedence_v9.json",
+   "order": [
+    "status",
+    "history",
+    "mi_split",
+    "drug_buckets",
+    "ext_rename",
+    "phecode"
+   ],
+   "n_suppressed": 1288,
+   "rule": "A diagnosis row emits EXACTLY ONE token. Walk the tables in `precedence` order; the first table that claims the ICD code owns the row, and the plain ICD->phecode lookup MUST NOT also fire for it. Without this, `Z86.73` (personal history of stroke) emitted BOTH PHECODE:433.31H (history) AND PHECODE:433.31 (foreground ACUTE stroke) -- 118 such collisions were measured, led by Z87891 (1,297 patients, claimed by history AND status AND phecode 318)."
+  },
+  "identity_naming": "UNIFORM: every scheme, INCLUDING identity, emits '<item_key>:<label>'. v8 had an undocumented exception (identity emitted the bare key) which minted 12 PROC names that did not exist.",
+  "ext_rename": {
+   "ref_file": "ext_rename_v9.json",
+   "rule": "Map-only phecodes (in the official map, absent from phecode_definitions1.2, ZERO ICD9CM members) do NOT wear PHECODE: form. After ICD -> phecode, look the phecode up here: if present, emit the EXT: token instead. All EXT tokens are background except EXT:COVID19."
+  },
+  "lab_censored_values": {
+   "applies_to": "every LAB item (it fires on the 11 listed in censored_measured; the rest simply have no censored rows in this cohort, and the rule costs nothing where it does not fire).",
+   "parse_order": [
+    "1. valuenum is present  -> use it. Nothing changes.",
+    "2. value matches ^\\s*([<>])\\s*([0-9.]+)  -> censored (2 rows in cohort). Use it.",
+    "3. valuenum AND value are both empty, and comments matches ^\\s*([<>])\\s*([0-9.]+)  -> censored (14,516 rows). Use it.",
+    "4. otherwise (UNABLE TO REPORT / CLOTTED / hemolysed / '___') -> :missing. This is the ONLY case that is genuinely not a result: 7,318 rows."
+   ],
+   "substitution": "'<N' -> bin the value N-eps.  '>N' -> bin the value N+eps.  eps is small next to the assay resolution. Then run the NORMAL pipeline (valid_range, then edges / ref_range).",
+   "THE BOUNDARY TRAP": "SUBSTITUTE N-eps, NOT N. LAB:51003's lower edge IS 0.01 and its censored form IS '<0.01'. searchsorted(side='right') on exactly 0.01 returns bin 1 -- `indeterminate` -- so substituting N would file 11,802 DEFINITIVELY NEGATIVE troponins as SUSPECTED MI. The fix would stop losing the signal and start fabricating the opposite one.",
+   "ANCHOR THE MATCH": "Match at the START of the field, not anywhere in it. The troponin comment is '<0.01.  cTropnT > 0.10 ng/mL suggests Acute MI.' -- it carries BOTH the result (<0.01) and the assay's reference sentence (> 0.10), so a rule that picks the wrong one reads a definitively NEGATIVE troponin as a high one. MEASURED: on this cohort an unanchored re.search is harmless, because the result happens to precede the reference sentence and search() scans from the left -- 0 rows differ. Anchoring is still the correct rule (a findall-and-take-last, a re-worded comment, or a search for '>' alone all break), but it is a latent hazard here, not an active one. Do not oversell it.",
+   "suffixes": "the number may carry a trailing '*' or '#' or '.' ('<3*.', '<0.2#.', '>10.0*.'); strip them. Do not strip a leading digit.",
+   "measured": "21,875 LAB rows in the cohort have a NULL valuenum. 14,518 (66.4%) carry a censored result -- 14,516 in `comments`, 2 in `value` itself -- and are recovered. 7,357 (33.6%) are genuinely unresultable (UNABLE TO REPORT / CLOTTED / hemolysed / '___') and stay :missing. Reproduce with scripts/verify_censored_lab.py."
+  },
+  "proc_selection": {
+   "keep": [
+    "1-Intubation/Extubation",
+    "2-Ventilation",
+    "4-Procedures",
+    "5-Imaging",
+    "Access Lines - Invasive",
+    "Access Lines - Peripheral",
+    "Dialysis",
+    "GI/GU"
+   ],
+   "drop": {
+    "3-Significant Events": "location transfers (OR Received / OR Sent), not procedures",
+    "6-Cultures": "duplicates hosp/microbiologyevents, which carries the RESULT",
+    "7-Communication": "nursing-workflow ('Family updated by RN')",
+    "Medications": "an intervention decision; survey category 3, undecided"
+   },
+   "then": "rank the surviving itemids by patient coverage and take the top 20 (aggregating the four IV gauges into PROC:periph_iv and the two CXR views into PROC:chest_xray, as before).",
+   "source": "d_items.category, where linksto == 'procedureevents'"
+  },
+  "intervention_rule": {
+   "layer_1_which": "an intervention enters the vocabulary ONLY if it IS a severity measure rather than a treatment for an already-measured state. The SOFA line: vasopressor dose IS the cardiovascular organ-failure score; mechanical ventilation IS the respiratory one. Insulin/potassium/furosemide/antibiotics treat glucose/K/urine/WBC, all of which are already tokens -- the state is the signal, the drug is not.",
+   "layer_3_how": "every intervention token is READ-ONLY CONTEXT: ignore_loss = 1, never a prediction target. The model must SEE the pressor (or it will read a rising blood pressure as spontaneous recovery) and must never be SCORED on foreseeing the clinician's decision to start it.",
+   "applies_to": [
+    "VASO (9 items, 12 tokens)",
+    "PROC (20 items, 20 tokens)"
+   ],
+   "known_leak": "CLOSED 2026-07-17. Was: 'furosemide (31.8% of the cohort) drives OUTPUT:urine, which BEARS LOSS and is the AKI signal. Urine output is an OUTCOME, not merely a measured state, so layer 1 does not fully cover it. The model will see oliguria resolve without seeing the diuretic. Recorded, not fixed.' Fixed by adding DIURETIC:{furosemide,torsemide,bumetanide,ethacrynic} from hosp/prescriptions (55,747 patients; the ICU IV table would have covered only 22,003), background like every other intervention. Loop diuretics only -- thiazides/spironolactone are chronic therapy, not the acute lever that moves urine within hours.",
+   "history": "vasopressors were foreground until 2026-07-13. PROC was already background. The two were never reconciled; this rule reconciles them."
+  },
+  "red_cell_axis": {
+   "kept": {
+    "LAB:51222": "haemoglobin -- red-cell MASS + the transfusion decision",
+    "LAB:51250": "MCV -- cell SIZE (r = -0.017 with Hgb: an independent dimension)",
+    "LAB:51277": "RDW -- size DISPERSION (r = -0.458 with Hgb)"
+   },
+   "removed": {
+    "LAB:51221": "haematocrit -- r = +0.972 with haemoglobin. The same quantity, read off a different column. Haemoglobin is kept because it is the variable the transfusion decision is made on.",
+    "LAB:51279": "red-cell count -- r = +0.891 with haemoglobin, +0.922 with haematocrit. A third view of red-cell mass.",
+    "LAB:51249": "MCHC -- NOT AN INDEPENDENT MEASUREMENT. MCHC = Hgb / Hct * 100, and the cohort confirms it: median absolute error 0.035 against that formula over 219,214 paired draws. REPORT.md already recorded this deletion ('MCH/MCHC deleted, collinear with MCV') and it was never executed."
+   },
+   "principle": "one token per independent dimension. The same rule already deleted MAP (collinear with systolic/diastolic BP); it is now applied to the red-cell axis, where it had been declared and not carried out."
+  }
+ },
+ "LAB:51003": {
+  "scheme": "clinical",
+  "edges": [
+   0.01,
+   0.105
+  ],
+  "labels": [
+   "undetectable",
+   "indeterminate",
+   "positive"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "unit": "ng/mL",
+  "censor_recovery": {
+   "source_column": "comments",
+   "required": true,
+   "left_censor": {
+    "regex": "^\\s*(?:<|less\\s+than)\\s*0?\\.0*1\\b",
+    "impute_valuenum": 0.005
+   },
+   "right_censor": {
+    "regex": "^\\s*>\\s*([0-9]+(?:\\.[0-9]+)?)",
+    "impute_valuenum": "capture_group_1"
+   },
+   "unparsed_null": "missing"
+  },
+  "edge_rationale": "assay LOD=0.01; assay-printed MI threshold '>0.10 ng/mL suggests Acute MI' => 0.10 must NOT be MI-positive; values are 2dp so edges are threshold+half-tick (0.005) to neutralise searchsorted_side=right. Zero value collisions on 0.105 and 1.005 (verified); 317 rows at exactly 0.10 and 11 at exactly 1.0 now land in the lower bin, which is clinically correct.",
+  "drops": {
+   "lo": "ref_range_lower=0.0 on all 25,401 rows => lo requires v<0, physically impossible, fired 0 times",
+   "normal": "ref_range_upper=0.01 == valuenum minimum; side=right pushed all 743 v==0.01 rows into hi => normal fired 0 times",
+   "hi": "replaced; 49.7% of it was below the assay's own MI threshold"
+  },
+  "note": "Troponin T. v8 was ref_range_3way and degenerated to hi 53.3% / missing 46.7% / normal 0% / lo 0%. The 46.7% NULL valuenum is NOT absent data: it is the below-detection rule-out-MI result carried in comments. Measured on cohort: undetectable 11,843 (46.6%) / detectable_low 7,110 (28.0%) / elevated 5,219 (20.5%) / high 1,215 (4.8%) / missing 14 (0.1%). H: 0.997 -> 1.718 bits.",
+  "censored_parser": "see _conventions.lab_censored_values",
+  "censored_rows": 11802,
+  "censored_form": "<0.01",
+  "censored_dest": "undetectable (11,799) / positive (3, censored ABOVE the assay's ceiling). 46.5% of ALL troponin rows; the bin was receiving zero",
+  "censored_measured": "11802 cohort rows report '<0.01' in comments with a NULL valuenum; they belong in :undetectable (11,799) / positive (3, censored ABOVE the assay's ceiling). 46.5% of ALL troponin rows; the bin was receiving zero. Before Phase I they were :missing."
+ },
+ "LAB:50820": {
+  "scheme": "clinical",
+  "valid_range": [
+   6.5,
+   7.9
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   7.35,
+   7.455
+  ],
+  "labels": [
+   "acidemia",
+   "normal",
+   "alkalemia"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "arterial blood gas",
+  "source_itemids": [
+   50820,
+   52033
+  ],
+  "derivation": "ARTERIAL ONLY: keep rows whose specimen_id carries itemid 52033 == 'ART.'. 40.2% of this SHARED blood-gas panel is not arterial; venous/mixed/central-venous/no-52033 rows -> :missing, NEVER assumed arterial. (Phase H: a separate *_VEN item existed briefly to hold the venous values as their own token; folded back into this exclusion-only filter to keep the top-20 LAB budget -- the anti-contamination fix survives, the extra item does not.)",
+  "derived": true
+ },
+ "LAB:50818": {
+  "scheme": "clinical",
+  "valid_range": [
+   10,
+   150
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   35,
+   45.5
+  ],
+  "labels": [
+   "hypocapnia",
+   "normal",
+   "hypercapnia"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "arterial blood gas",
+  "source_itemids": [
+   50818,
+   52033
+  ],
+  "derivation": "ARTERIAL ONLY: keep rows whose specimen_id carries itemid 52033 == 'ART.'. 40.2% of this SHARED blood-gas panel is not arterial; venous/mixed/central-venous/no-52033 rows -> :missing, NEVER assumed arterial. (Phase H: a separate *_VEN item existed briefly to hold the venous values as their own token; folded back into this exclusion-only filter to keep the top-20 LAB budget -- the anti-contamination fix survives, the extra item does not.)",
+  "derived": true
+ },
+ "LAB:50821": {
+  "scheme": "clinical",
+  "valid_range": [
+   20,
+   700
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   60,
+   100.5
+  ],
+  "labels": [
+   "hypoxemia",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "arterial blood gas; venous-contamination of critical_lo is a separate open item (review 3.1), not addressed by D-2",
+  "source_itemids": [
+   50821,
+   52033
+  ],
+  "derivation": "ARTERIAL ONLY: keep rows whose specimen_id carries itemid 52033 == 'ART.'. 40.2% of this SHARED blood-gas panel is not arterial; venous/mixed/central-venous/no-52033 rows -> :missing, NEVER assumed arterial. (Phase H: a separate *_VEN item existed briefly to hold the venous values as their own token; folded back into this exclusion-only filter to keep the top-20 LAB budget -- the anti-contamination fix survives, the extra item does not.)",
+  "derived": true
+ },
+ "LAB:50802": {
+  "scheme": "clinical",
+  "valid_range": [
+   -40,
+   40
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   -2,
+   2.05
+  ],
+  "labels": [
+   "deficit",
+   "normal",
+   "excess"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "arterial blood gas; BE beyond +/-40 is not producible by an analyzer"
+ },
+ "CHART:GCStotal": {
+  "scheme": "clinical",
+  "derived_from": {
+   "eye": 220739,
+   "verbal": 223900,
+   "motor": 223901,
+   "agg": "sum of the three valuenum at the same (stay_id, charttime); require all three present"
+  },
+  "override_bins": {
+   "unassessable_ett": {
+    "condition": "chartevents itemid 223900 (GCS - Verbal Response) .value == 'No Response-ETT' at the same (stay_id, charttime)",
+    "precedence": "evaluated BEFORE numeric binning; bypasses edges entirely"
+   }
+  },
+  "edges": [
+   9,
+   13
+  ],
+  "labels": [
+   "severe",
+   "moderate",
+   "mild"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Glasgow Coma Scale (total)",
+  "source_itemids": [
+   220739,
+   223900,
+   223901
+  ],
+  "derivation": "E(220739)+V(223900)+M(223901) at a matching charttime (98.7% align). MIMIC gives Verbal 'No Response-ETT' valuenum=1.0, identical to true no-response: route those observations to :unassessable, NOT to a low score. 33.9% of all GCS obs are intubated and 'mild' is mathematically unreachable when intubated.",
+  "derived": true
+ },
+ "CHART:223835": {
+  "scheme": "clinical",
+  "unit": "percent",
+  "unit_normalize": {
+   "rule": "if value <= 1.0: value = value * 100.0",
+   "apply_order": 1,
+   "reason": "102 events are recorded on the 0.21-1.0 fraction scale (observed 0.0/0.35/0.5/1.0); the rest are on the 21-100 percent scale. v8 only stated this in a free-text note."
+  },
+  "valid_range": [
+   21,
+   100
+  ],
+  "valid_range_action": "missing",
+  "valid_range_apply_order": 2,
+  "edges": [
+   40.5,
+   60.5
+  ],
+  "labels": [
+   "low",
+   "moderate",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Edges moved off the mode: FiO2==40 is 36.2% of all events and under v8 edges [40,60] with side=right it fell into 'moderate'. FiO2 <=40% is low-flow -> 'low'."
+ },
+ "CHART:220339": {
+  "scheme": "clinical",
+  "valid_range": [
+   0,
+   35
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   5.5,
+   10.5
+  ],
+  "labels": [
+   "low",
+   "moderate",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "cmH2O. Edges moved off the mode: PEEP==5 is 60.0% of all events and under v8 edges [5,10] with side=right it fell into 'moderate'. PEEP 5 is baseline/physiologic PEEP -> 'low'."
+ },
+ "CHART:220052": {
+  "scheme": "clinical",
+  "valid_range": [
+   20,
+   250
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   65,
+   100.5
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Arterial Blood Pressure mean (ABPm, INVASIVE line) — 41.0% of patients. NOT pooled with the non-invasive mean; CHART:220181 is a separate token."
+ },
+ "CHART:temperature": {
+  "scheme": "clinical",
+  "source_itemids": [
+   223761,
+   223762
+  ],
+  "source": "icu/chartevents",
+  "unit_normalisation": {
+   "target_unit": "degF",
+   "223761": "already degF (valueuom = '°F' on 100% of 170,305 rows) -> identity",
+   "223762": "degC (valueuom = '°C' on 100% of 28,193 rows) -> degF: v*9/5+32",
+   "rule": "dispatch on itemid ONLY; the itemid/valueuom split is 100% clean, no value-based unit sniffing needed"
+  },
+  "plausible_range_F": [
+   77,
+   113
+  ],
+  "implausible_action": "missing",
+  "edges": [
+   96.8,
+   100.4
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "fever"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Temperature (ICU)",
+  "derivation": "union of 223761 (degF; 100% of its rows) and 223762 (degC; 100% of its rows); convert 223762 with F = C*9/5+32 then bin on the degF scale. 198,498 obs / 99.4% of patients / 14,235 explicit fevers — v8 had NO ICU temperature token at all.",
+  "derived": true
+ },
+ "MICRO_RESIST": {
+  "tokens": [
+   "MRSA",
+   "VRE",
+   "ESBL"
+  ],
+  "deleted": [
+   "CRE",
+   "MDR"
+  ],
+  "emit_level": "one token per (micro_specimen_id, organism) that satisfies the rule; timestamp = the specimen's charttime",
+  "interpretation_domain": "S=58,553 R=15,057 I=2,455 D/Z/N=10. ONLY interpretation=='R' counts. 'I' does NOT count. D/Z/N -> ignore.",
+  "enterobacterales_regex": "ESCHERICHIA|KLEBSIELLA|RAOULTELLA|PROTEUS|ENTEROBACTER(?!IACEAE)|SERRATIA|CITROBACTER|MORGANELLA|PROVIDENCIA|HAFNIA|SALMONELLA|SHIGELLA",
+  "rules": {
+   "MRSA": {
+    "rule": "(ORG==Saureus AND NORM(ab_name) IN ('OXACILLIN','METHICILLIN') AND interpretation=='R') OR (NORM(org_name) CONTAINS 'METHICILLIN RESISTANT')",
+    "support": "858 specimens / 405 patients (union). AST-arm alone 583/265; name-arm alone 298/243; overlap only 23 specimens.",
+    "why_union": "the ONE rule written in v8 (org_name ~ METHICILLIN RESISTANT) fires almost exclusively on MRSA SCREEN (456 rows) and Staph aureus Screen (18) and therefore misses 96% of AST-defined MRSA from real cultures."
+   },
+   "VRE": {
+    "rule": "ORG==Enterococcus AND NORM(ab_name)=='VANCOMYCIN' AND interpretation=='R'",
+    "support": "402 specimens / 265 patients (of 1,350 Enterococcus specimens / 677 pts)"
+   },
+   "ESBL": {
+    "rule": "re.search(enterobacterales_regex, NORM(org_name)) AND NORM(ab_name) IN ('CEFTRIAXONE','CEFTAZIDIME') AND interpretation=='R'",
+    "support": "639 specimens / 317 patients (of 4,086 Enterobacterales specimens / 1,445 pts)",
+    "note": "3rd-generation-cephalosporin-resistance PROXY. MIMIC-IV has no ESBL confirmatory test. AST coverage on Enterobacterales is high: CEFTAZIDIME tested on 4,048/4,086, CEFTRIAXONE on 4,043/4,086."
+   }
+  }
+ },
+ "CHART:220181": {
+  "scheme": "clinical",
+  "edges": [
+   65,
+   100.5
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Non Invasive Blood Pressure mean (NBPm). Kept SEPARATE from the arterial-line mean 220052, exactly as the project already does for SBP (220050 invasive / 220179 non-invasive) and DBP (220051 / 220180). Upper edge 100.5 not 100 because searchsorted_side='right' would otherwise push the 4,626 events of exactly 100 into :high.",
+  "measured": "472,451 cohort events / 4,955 patients (99.1%). low 16.4% / normal 73.8% / high 9.8%; extreme <50 1.27%, >130 0.53%. NULL valuenum = 0 rows -> no :missing bin.",
+  "valid_range": [
+   20,
+   250
+  ],
+  "valid_range_action": "missing"
+ },
+ "LAB:51487": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "POS": "pos"
+  },
+  "source_itemids": [
+   51487
+  ],
+  "note": "Urinalysis Nitrite (UTI screen -- only neg/pos meaningful)"
+ },
+ "LAB:51466": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "TR": "low",
+   "SM": "low",
+   "MOD": "high",
+   "LG": "high",
+   "LGE": "high"
+  },
+  "source_itemids": [
+   51466
+  ],
+  "note": "Urinalysis Blood"
+ },
+ "LAB:51486": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "TR": "low",
+   "SM": "low",
+   "MOD": "high",
+   "LG": "high"
+  },
+  "source_itemids": [
+   51486
+  ],
+  "note": "Urinalysis Leukocyte Esterase"
+ },
+ "LAB:51464": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "SM": "low",
+   "MOD": "high",
+   "LG": "high"
+  },
+  "source_itemids": [
+   51464
+  ],
+  "note": "Urinalysis Bilirubin"
+ },
+ "LAB:51478": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "TR": "low",
+   "70": "low",
+   "100": "low",
+   "150": "low",
+   "200": "high",
+   "250": "high",
+   "300": "high",
+   "500": "high",
+   "1000": "high"
+  },
+  "source_itemids": [
+   51478
+  ],
+  "note": "Urinalysis Glucose (mg/dL semi-quant)"
+ },
+ "LAB:51484": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "TR": "low",
+   "10": "low",
+   "15": "low",
+   "20": "low",
+   "40": "high",
+   "50": "high",
+   "60": "high",
+   "80": "high",
+   "150": "high"
+  },
+  "source_itemids": [
+   51484
+  ],
+  "note": "Urinalysis Ketone (mg/dL semi-quant)"
+ },
+ "LAB:51492": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "TR": "low",
+   "10": "low",
+   "20": "low",
+   "25": "low",
+   "30": "low",
+   "50": "low",
+   "70": "low",
+   "100": "high",
+   "300": "high"
+  },
+  "source_itemids": [
+   51492
+  ],
+  "note": "Urinalysis Protein (mg/dL semi-quant)"
+ },
+ "LAB:51514": {
+  "scheme": "ua_dipstick",
+  "edges": null,
+  "labels": [
+   "neg",
+   "low",
+   "high"
+  ],
+  "value_map": {
+   "NEG": "neg",
+   "0.2": "low",
+   "1": "low",
+   "2": "high",
+   "3": "high",
+   "4": "high",
+   "6": "high",
+   "8": "high",
+   "12": "high"
+  },
+  "source_itemids": [
+   51514
+  ],
+  "note": "Urinalysis Urobilinogen (mg/dL semi-quant)"
+ },
+ "LAB:51491": {
+  "scheme": "clinical",
+  "edges": [
+   5.5,
+   7.0
+  ],
+  "labels": [
+   "acidic",
+   "normal",
+   "alkaline"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   4.0,
+   9.0
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51491
+  ],
+  "note": "Urinalysis pH"
+ },
+ "LAB:51498": {
+  "scheme": "clinical",
+  "edges": [
+   1.01,
+   1.025
+  ],
+  "labels": [
+   "dilute",
+   "normal",
+   "concentrated"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   1.0,
+   1.06
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51498
+  ],
+  "note": "Urinalysis Specific Gravity"
+ },
+ "LAB:51256": {
+  "scheme": "clinical",
+  "edges": [
+   40,
+   70
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0,
+   100
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51256
+  ],
+  "note": "Neutrophils (% of WBC)"
+ },
+ "LAB:51244": {
+  "scheme": "clinical",
+  "edges": [
+   20,
+   40
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0,
+   100
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51244
+  ],
+  "note": "Lymphocytes (% of WBC)"
+ },
+ "LAB:51254": {
+  "scheme": "clinical",
+  "edges": [
+   2,
+   8
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0,
+   100
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51254
+  ],
+  "note": "Monocytes (% of WBC)"
+ },
+ "LAB:51200": {
+  "scheme": "clinical",
+  "edges": [
+   5.0
+  ],
+  "labels": [
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0,
+   100
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51200
+  ],
+  "note": "Eosinophils (% of WBC -- only eosinophilia meaningful)"
+ },
+ "LAB:51146": {
+  "scheme": "clinical",
+  "edges": [
+   2.0
+  ],
+  "labels": [
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "valid_range": [
+   0,
+   100
+  ],
+  "valid_range_action": "missing",
+  "source_itemids": [
+   51146
+  ],
+  "note": "Basophils (% of WBC -- only basophilia meaningful)"
+ },
+ "OUTPUT:urine": {
+  "scheme": "rate_kdigo",
+  "unit": "mL/kg/h",
+  "source_itemids": [
+   226559,
+   226560,
+   226561,
+   226563,
+   226564,
+   226565,
+   226567,
+   226557,
+   226558,
+   226584,
+   226627,
+   226631,
+   227489,
+   227488
+  ],
+  "derivation": "TOTAL urine volume per (stay_id, charttime bucket) = sum of the PURE urine paths [226559 Foley, 226560 Void, 226561 Condom Cath, 226563 Suprapubic, 226564/226565 R/L Nephrostomy, 226567 Straight Cath, 226557/226558 R/L Ureteral Stent, 226584 Ileoconduit, 226627 OR Urine, 226631 PACU Urine] PLUS the net irrigant term max(0, 227489 - 227488) (bladder irrigation instils saline (227488, 742,820 mL) and it returns mixed with urine (227489, 866,618 mL); summing the OUT arm raw would tokenise 742 L of saline as urine). THEN rate = total / (weight_kg * dt_h). Recovers 46,675 events and gives 1,166 patients (23.8% of the cohort) a urine signal they previously did not have at all.",
+  "dt_h": "charttime - charttime of the PREVIOUS urine event of ANY path in the SAME stay_id; valid only if 0 < dt <= 6h",
+  "weight_kg": "per-stay median of 224639 (Daily Weight, kg); else 226512 (Admission Weight, kg); else 226531 (Admission Weight, LB) * 0.45359237; window 20-400 kg; else cohort median 79.3 kg",
+  "edges": [
+   0.5,
+   1.0
+  ],
+  "labels": [
+   "oliguria",
+   "low_normal",
+   "normal"
+  ],
+  "threshold_source": "KDIGO 2012 AKI urine-output criteria. Absolute mL/kg/h, so unioning the collection routes needs no recalibration of the edges.",
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Urine output (all collection routes)",
+  "derived": true
+ },
+ "PROC:periph_iv": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source_itemids": [
+   224275,
+   224277,
+   224274,
+   224276,
+   224566,
+   229468
+  ],
+  "derivation": "union of every peripheral IV cannula gauge (20/18/22/16/14/24G). The gauge is a nuisance dimension the 'merge' was meant to remove; v9 kept only 20G and dropped the other 9,620 insertions.",
+  "note": "Peripheral IV catheter placed",
+  "derived": true
+ },
+ "PROC:chest_xray": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source_itemids": [
+   225459,
+   229581
+  ],
+  "derivation": "union of 225459 (Chest X-Ray) and 229581 (Portable Chest X-Ray). Portability is an acuity signal, not a different exam -- if it is wanted, it belongs as a bin on this token, never as a deleted arm.",
+  "note": "Chest radiograph performed",
+  "derived": true
+ },
+ "CHART:glucose_fingerstick": {
+  "scheme": "clinical",
+  "source_itemids": [
+   225664
+  ],
+  "derivation": "chartevents 225664 'Glucose finger stick'. A distinct clinical act (bedside, minutes, drives insulin dosing) with NO labevents counterpart -- the superset claim that justified deleting the chart Labs category does not hold for it.",
+  "valid_range": [
+   10,
+   1000
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   70,
+   180.5
+  ],
+  "labels": [
+   "hypoglycemia",
+   "normal",
+   "hyperglycemia"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Point-of-care (fingerstick) glucose",
+  "derived": true
+ },
+ "STAY:hosp_admit": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source": "hosp/admissions.admittime",
+  "note": "Hospital admission"
+ },
+ "STAY:hosp_discharge": {
+  "scheme": "categorical_map",
+  "source": "hosp/admissions.dischtime + discharge_location",
+  "edges": null,
+  "category_map": {
+   "home": [
+    "HOME",
+    "HOME HEALTH CARE"
+   ],
+   "facility_transfer": [
+    "SKILLED NURSING FACILITY",
+    "REHAB",
+    "CHRONIC/LONG TERM ACUTE CARE",
+    "PSYCH FACILITY",
+    "OTHER"
+   ],
+   "serious_or_death": [
+    "HOSPICE",
+    "AGAINST ADVICE",
+    "DIED"
+   ]
+  },
+  "labels": [
+   "home",
+   "facility_transfer",
+   "serious_or_death"
+  ],
+  "note": "Hospital discharge (3-tier: home / facility / hospice-AMA-death)",
+  "collapse_rationale": "10 disposition categories -> 3 for the 2/3-tier rule. DIED here is a discharge-location code (occasionally distinct from the DEATH event timestamp); hospice and against-medical-advice are pooled with it as the 'did not have a routine recovery' class."
+ },
+ "STAY:icu_admit": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source": "icu/icustays.intime",
+  "note": "ICU admission"
+ },
+ "STAY:icu_discharge": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source": "icu/icustays.outtime",
+  "note": "ICU discharge"
+ },
+ "STAY:ed_arrival": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "source": "ed/edstays.intime",
+  "note": "ED arrival"
+ },
+ "STAY:ed_depart": {
+  "scheme": "categorical_map",
+  "source": "ed/edstays.outtime + disposition",
+  "edges": null,
+  "category_map": {
+   "admitted": [
+    "ADMITTED"
+   ],
+   "home": [
+    "HOME"
+   ],
+   "other": [
+    "TRANSFER",
+    "ELOPED",
+    "LEFT WITHOUT BEING SEEN",
+    "EXPIRED"
+   ]
+  },
+  "labels": [
+   "admitted",
+   "home",
+   "other"
+  ],
+  "note": "ED departure (3-tier: admitted / home / other)"
+ },
+ "VASO:norepinephrine": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221906
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Norepinephrine infusion",
+  "derived": true
+ },
+ "VASO:epinephrine": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221289,
+   229617
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Epinephrine infusion",
+  "derived": true
+ },
+ "VASO:phenylephrine": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221749,
+   229630,
+   229632
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Phenylephrine infusion",
+  "derived": true
+ },
+ "VASO:dopamine": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221662
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Dopamine infusion",
+  "derived": true
+ },
+ "VASO:dobutamine": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221653
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Dobutamine infusion",
+  "derived": true
+ },
+ "VASO:milrinone": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221986
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Milrinone infusion",
+  "derived": true
+ },
+ "VASO:vasopressin": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   222315
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "units/hour",
+  "note": "Vasopressin infusion",
+  "derived": true
+ },
+ "VASO:angiotensin2": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "icu/inputevents",
+  "source_itemids": [
+   229709,
+   229764
+  ],
+  "derivation": "one token at each infusion START (a new inputevents row with a new starttime). Duplicate itemids for the same agent are unioned.",
+  "unit": "mcg/kg/min",
+  "note": "Angiotensin2 infusion",
+  "derived": true
+ },
+ "DIURETIC:furosemide": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "hosp/prescriptions",
+  "drug_regex": "furosemide|lasix",
+  "derivation": "one token at each order START (prescriptions.starttime). Matched on prescriptions.drug case-insensitively against `drug_regex`; brand names included. Dose is NOT binned -- the token says the drug was given, and the state it acts on (OUTPUT:urine) is already measured at higher fidelity.",
+  "note": "Furosemide (loop diuretic)",
+  "measured": "54,534 patients on the full population",
+  "why_here": "closes intervention_rule.known_leak: OUTPUT:urine bears loss and this is what moves it; without the token the model sees oliguria resolve for no reason.",
+  "derived": true
+ },
+ "DIURETIC:torsemide": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "hosp/prescriptions",
+  "drug_regex": "torsemide|demadex",
+  "derivation": "one token at each order START (prescriptions.starttime). Matched on prescriptions.drug case-insensitively against `drug_regex`; brand names included. Dose is NOT binned -- the token says the drug was given, and the state it acts on (OUTPUT:urine) is already measured at higher fidelity.",
+  "note": "Torsemide (loop diuretic)",
+  "measured": "8,108 patients on the full population",
+  "why_here": "closes intervention_rule.known_leak: OUTPUT:urine bears loss and this is what moves it; without the token the model sees oliguria resolve for no reason.",
+  "derived": true
+ },
+ "DIURETIC:bumetanide": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "hosp/prescriptions",
+  "drug_regex": "bumetanide|bumex",
+  "derivation": "one token at each order START (prescriptions.starttime). Matched on prescriptions.drug case-insensitively against `drug_regex`; brand names included. Dose is NOT binned -- the token says the drug was given, and the state it acts on (OUTPUT:urine) is already measured at higher fidelity.",
+  "note": "Bumetanide (loop diuretic)",
+  "measured": "1,640 patients on the full population",
+  "why_here": "closes intervention_rule.known_leak: OUTPUT:urine bears loss and this is what moves it; without the token the model sees oliguria resolve for no reason.",
+  "derived": true
+ },
+ "DIURETIC:ethacrynic": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "started"
+  ],
+  "source": "hosp/prescriptions",
+  "drug_regex": "ethacrynic",
+  "derivation": "one token at each order START (prescriptions.starttime). Matched on prescriptions.drug case-insensitively against `drug_regex`; brand names included. Dose is NOT binned -- the token says the drug was given, and the state it acts on (OUTPUT:urine) is already measured at higher fidelity.",
+  "note": "Ethacrynic (loop diuretic)",
+  "measured": "165 patients on the full population",
+  "why_here": "closes intervention_rule.known_leak: OUTPUT:urine bears loss and this is what moves it; without the token the model sees oliguria resolve for no reason.",
+  "derived": true
+ },
+ "VASO:NEE": {
+  "scheme": "clinical",
+  "source": "icu/inputevents",
+  "source_itemids": [
+   221289,
+   221653,
+   221662,
+   221749,
+   221906,
+   221986,
+   222315,
+   229617,
+   229630,
+   229632,
+   229709,
+   229764
+  ],
+  "derivation": "Norepinephrine-equivalent dose (mcg/kg/min), the standard summary of total pressor burden: NEE = norepinephrine + epinephrine + phenylephrine/10 + dopamine/100 + dobutamine*0 + vasopressin_U_per_min*2.5 + angiotensin_II*10. Vasopressin is charted in units/HOUR: divide by 60 first. Recomputed at every rate change; emitted as a bin transition. Dobutamine and milrinone are INOTROPES, not vasopressors -- they contribute 0 to NEE and keep only their own agent token.",
+  "agent_valid_ranges": {
+   "norepinephrine": [
+    0.001,
+    5
+   ],
+   "epinephrine": [
+    0.001,
+    5
+   ],
+   "phenylephrine": [
+    0.01,
+    20
+   ],
+   "dopamine": [
+    0.1,
+    50
+   ],
+   "dobutamine": [
+    0.1,
+    40
+   ],
+   "milrinone": [
+    0.01,
+    1.5
+   ],
+   "vasopressin": [
+    0.01,
+    8
+   ],
+   "angiotensin2": [
+    0.1,
+    100
+   ]
+  },
+  "valid_range": [
+   0.001,
+   5
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   0.1,
+   0.5
+  ],
+  "labels": [
+   "low",
+   "moderate",
+   "high"
+  ],
+  "threshold_source": "Standard NEE tiers (<0.1 / 0.1-0.3 / 0.3-0.5 / >=0.5 mcg/kg/min); >=0.5 is refractory shock. They match this cohort: norepinephrine p25=0.05, p50=0.10, p75=0.20, p95=0.42.",
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Vasopressor burden (norepinephrine-equivalent)",
+  "derived": true
+ },
+ "CHART:228096": {
+  "scheme": "clinical",
+  "source_itemids": [
+   228096
+  ],
+  "derivation": "d_items types 228096 as Text: .value is the full descriptor (' 0  Alert and calm', '-1 Awakens to voice ...') and MIMIC puts the scale integer in .valuenum. Bin on .valuenum, which is populated on 100.0% of rows -- there is no unscoreable state to rescue here (a patient who cannot be roused IS a RASS of -5, an answer to the question, unlike pain, which he simply cannot be asked; see CHART:223791).",
+  "valid_range": [
+   -5,
+   4
+  ],
+  "valid_range_action": "drop",
+  "edges": [
+   -1.5,
+   0.5
+  ],
+  "labels": [
+   "sedated",
+   "calm_or_alert",
+   "agitated"
+  ],
+  "extra_bins": [],
+  "note": "Richmond Agitation-Sedation Scale (RASS)",
+  "measured": "143,505 cohort rows / 4,835 patients (96.7%). valuenum 100.0% populated, range [-5, 4], zero out-of-range. Bins: deep_sedation 16.4% / calm_or_alert 72.8% / agitated 10.8%.",
+  "drop_rationale": "An out-of-range value here is not an unmeasured value -- it is not a measurement at all. The event is DROPPED, not tokenised as :missing. Measured: RASS is a -5..+4 scale; valuenum is 100% populated and never leaves it. 0 of 143,505 rows. Tautological guard.",
+  "threshold_source": "RASS -2 is LIGHT SEDATION (eye contact to voice < 10 s), not 'calm or alert' (0 = alert and calm, -1 = drowsy). Every sedated state (<= -2) now sits in one bin. MEASURED: sedated 23.6% / calm_or_alert 65.6% / agitated 10.8%."
+ },
+ "CHART:223791": {
+  "scheme": "clinical",
+  "source_itemids": [
+   223791
+  ],
+  "derivation": "d_items types 223791 as Text: .value is a descriptor ('None', 'Moderate', 'Unable to Score') and MIMIC carries the 0-10 score in .valuenum. Bin on .valuenum. .value == 'Unable to Score' has NO valuenum and is the cannot-assess flag -- see override_bins; it is NOT a missing measurement.",
+  "override_bins": {
+   "unassessable": {
+    "condition": "chartevents 223791 .value == 'Unable to Score' (equivalently: .valuenum IS NULL on a non-empty .value)",
+    "precedence": "evaluated BEFORE numeric binning; bypasses edges entirely"
+   }
+  },
+  "valid_range": [
+   0,
+   10
+  ],
+  "valid_range_action": "drop",
+  "edges": [
+   1,
+   4
+  ],
+  "labels": [
+   "none",
+   "mild",
+   "moderate_or_severe"
+  ],
+  "extra_bins": [],
+  "note": "Pain level (ICU)",
+  "measured": "99,130 cohort rows / 4,616 patients (92.3%). valuenum populated 72.1%; the 27.9% without it are 'Unable to Score' (27,621 rows -- the item's most common value) and become :unassessable, not :missing. Of the scored rows: none 38.4% / mild 17.9% / moderate_or_severe 43.7%; zero out-of-range.",
+  "drop_rationale": "An out-of-range value here is not an unmeasured value -- it is not a measurement at all. The event is DROPPED, not tokenised as :missing. Measured: pain is a 0-10 scale; valuenum IS the scale reading and cannot leave [0,10]. 0 of 99,130 rows. Tautological guard."
+ },
+ "CHART:223834": {
+  "scheme": "clinical",
+  "source_itemids": [
+   223834
+  ],
+  "derivation": "Supplemental O2 flow rate as charted (d_items: Numeric, L/min; .valuenum populated on 100.0% of rows).",
+  "valid_range": [
+   0,
+   80
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   6
+  ],
+  "labels": [
+   "low_flow",
+   "high_flow"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Supplemental O2 flow rate",
+  "measured": "62,163 cohort rows / 3,760 patients (75.2%). valuenum 100.0% populated; max 1,210 L/min -- 35 rows (0.06%) exceed the valid_range and go to :missing, which is the guard doing its job on an impossible flow rate. Bins: low_flow 64.0% / high_flow 36.0%."
+ },
+ "PROC:224385": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Intubation",
+  "measured": "procedureevents: 794 cohort rows / 623 patients (12.5%). d_items types 224385 as a Processes event, the same shape as the Extubation item (227194) it pairs with."
+ },
+ "MICRO:RAPID PLASMA REAGIN TEST": {
+  "source_test_name": "RAPID PLASMA REAGIN TEST",
+  "measured": "1,271 cohort rows / 737 patients (14.7%). comments: NONREACTIVE 1,232 / REACTIVE 31. Ranks 13th by coverage -- ABOVE MICRO:TISSUE (9.9%), which was already in. The 18 items before Phase J were not in fact the top 18.",
+  "note": "Rapid plasma reagin (syphilis screen)",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:Legionella Urinary Antigen": {
+  "source_test_name": "Legionella Urinary Antigen ",
+  "measured": "1,070 cohort rows / 726 patients (14.5%). NEGATIVE 1,041; 7 rows carry 'PRESUMPTIVE POSITIVE FOR LEGIONELLA SEROGROUP 1 ANTIGEN' in org_name. Ranks 14th -- also above TISSUE.",
+  "note": "Legionella urinary antigen",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:Chlamydia trachomatis, Nucleic Acid Probe, with Amplification": {
+  "source_test_name": "Chlamydia trachomatis, Nucleic Acid Probe, with Amplification",
+  "measured": "27,411 full-population patients (8%). Chlamydia NAAT (modern molecular assay).",
+  "note": "Chlamydia trachomatis NAAT",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:NEISSERIA GONORRHOEAE (GC), NUCLEIC ACID PROBE, WITH AMPLIFICATION": {
+  "source_test_name": "NEISSERIA GONORRHOEAE (GC), NUCLEIC ACID PROBE, WITH AMPLIFICATION",
+  "measured": "26,835 full-population patients (7%). Gonorrhea NAAT.",
+  "note": "Neisseria gonorrhoeae NAAT",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:SMEAR FOR BACTERIAL VAGINOSIS": {
+  "source_test_name": "SMEAR FOR BACTERIAL VAGINOSIS",
+  "measured": "13,144 full-population patients (4%).",
+  "note": "Bacterial vaginosis smear",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:OVA + PARASITES": {
+  "source_test_name": "OVA + PARASITES",
+  "measured": "13,049 full-population patients (4%). Stool O&P (GI/parasitic).",
+  "note": "Ova and parasites (stool)",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "MICRO:YEAST VAGINITIS CULTURE": {
+  "source_test_name": "YEAST VAGINITIS CULTURE",
+  "measured": "12,595 full-population patients (3%).",
+  "note": "Yeast vaginitis culture",
+  "scheme": "micro",
+  "edges": null,
+  "labels": [
+   "neg",
+   "pos"
+  ],
+  "reduction": "no-growth=neg; growth=pos。菌种→MICRO_ORG:*;耐药表型→MICRO_RESIST:*(MRSA/VRE/ESBL/CRE/MDR);弃用worst-case S/I/R(#4)"
+ },
+ "CHART:224685": {
+  "scheme": "clinical",
+  "source_itemids": [
+   224685
+  ],
+  "derivation": "Observed tidal volume per breath, mL, as charted (d_items: Numeric).",
+  "valid_range": [
+   0,
+   25
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   6,
+   8
+  ],
+  "labels": [
+   "low",
+   "lung_protective",
+   "injurious"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Tidal Volume (observed)",
+  "measured": "63,036 rows / 2,377 patients (47.5%, the ventilated population). After PBW normalisation: p05 4.5 / p25 6.0 / p50 6.9 / p75 8.1 / p95 10.9 mL/kg. Bins: low 24.9% / lung_protective 48.4% / injurious 26.7%.",
+  "unit": "mL/kg predicted body weight",
+  "pbw_rule": "PBW (Devine) = 50 + 0.91*(height_cm - 152.4) for M, 45.5 + 0.91*(height_cm - 152.4) for F, floored at 30 kg. height_cm from chartevents 226730 (cm) or 226707 (inches x 2.54), first value per patient, plausibility window [100, 250] cm. MEASURED: height is charted for 52.9% of the cohort; the remainder fall back to the SEX-SPECIFIC cohort median (M 175 cm, F 160 cm). Do NOT substitute actual body weight -- PBW exists precisely because lung size tracks height, not adiposity, and using actual weight would under-ventilate the obese.",
+  "threshold_source": "ARDSNet / ARDS Network low-tidal-volume ventilation: 6-8 mL/kg PBW is the lung-protective band; above 8 is the volutrauma range. These are CLINICAL edges, not tertiles -- but the cohort agrees: p50 = 6.9 mL/kg."
+ },
+ "CHART:224695": {
+  "scheme": "clinical",
+  "source_itemids": [
+   224695
+  ],
+  "derivation": "Peak inspiratory pressure, cmH2O, as charted (d_items: Numeric).",
+  "valid_range": [
+   0,
+   80
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   20,
+   35
+  ],
+  "labels": [
+   "low",
+   "normal",
+   "high"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Peak Inspiratory Pressure",
+  "measured": "62,844 rows / 2,373 patients. p50 19 / p75 24 / p90 30 / p95 33 / p99 39. Bins: low 52% / normal 45.5% / high 2.5% -- the top bin is the barotrauma flag and is rare by design.",
+  "threshold_source": "35 cmH2O is the PEAK inspiratory pressure limit. It is NOT 30 -- 30 is the ARDSNet PLATEAU pressure limit, and peak exceeds plateau by the airway-resistance term, so 30 applied to a peak pressure flags normal ventilators. MEASURED: >30 = 8.5% of breaths, >35 = 2.5%."
+ },
+ "PROC:223253": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Magnetic Resonance Imaging",
+  "mimic_category": "5-Imaging",
+  "measured": "10.9% of the cohort. MIMIC category: 5-Imaging"
+ },
+ "PROC:221216": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "X-ray (non-chest)",
+  "mimic_category": "5-Imaging",
+  "measured": "8.5% of the cohort. MIMIC category: 5-Imaging. PROC:chest_xray already covers the chest"
+ },
+ "PROC:224560": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "PA Catheter (Swan-Ganz)",
+  "mimic_category": "Access Lines - Invasive",
+  "measured": "6.8% of the cohort. MIMIC category: Access Lines - Invasive"
+ },
+ "PROC:225400": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Bronchoscopy",
+  "mimic_category": "4-Procedures",
+  "measured": "6.8% of the cohort. MIMIC category: 4-Procedures"
+ },
+ "PROC:224267": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Cordis/Introducer",
+  "mimic_category": "Access Lines - Invasive; large-bore central line",
+  "measured": "6.4% of the cohort. MIMIC category: Access Lines - Invasive; large-bore central line"
+ },
+ "PROC:224270": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Dialysis Catheter",
+  "mimic_category": "Access Lines - Invasive",
+  "measured": "6.0% of the cohort. MIMIC category: Access Lines - Invasive"
+ },
+ "PROC:227712": {
+  "scheme": "identity",
+  "edges": null,
+  "labels": [
+   "done"
+  ],
+  "note": "Chest Tube Removed",
+  "mimic_category": "4-Procedures; pairs with OUTPUT:226588 chest tube",
+  "measured": "5.4% of the cohort. MIMIC category: 4-Procedures; pairs with OUTPUT:226588 chest tube"
+ },
+ "OUTPUT:226626": {
+  "scheme": "clinical",
+  "source_itemids": [
+   226626
+  ],
+  "valid_range": [
+   0,
+   10000
+  ],
+  "valid_range_action": "missing",
+  "edges": [
+   500,
+   2000
+  ],
+  "labels": [
+   "minor",
+   "significant",
+   "massive"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Estimated blood loss (OR)",
+  "derivation": "Surgical estimated blood loss, mL.",
+  "measured": "1,119 cohort rows / 800 patients (16.0%). p50 150 / p75 400 / p95 2,000 / p99 5,000. MAX 70,000 mL -- a human holds about 5,000, so this is a keying artefact; guarded. Edges are the CLINICAL cuts (500 mL = significant, 2,000 mL = massive-transfusion territory), NOT the tertiles (100/300), which would file a trivial 400 mL loss as `high`."
+ },
+ "OUTPUT:226571": {
+  "scheme": "quantile_3way_zero",
+  "source_itemids": [
+   226571
+  ],
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "valid_range": [
+   0,
+   4000
+  ],
+  "valid_range_action": "drop",
+  "edges": [
+   50,
+   150
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "note": "Emesis (vomit) volume",
+  "measured": "968 cohort rows / 486 patients (9.7%). Non-zero tertiles 50/150; max 2,000 mL.",
+  "edges_note": "tertiles of the NON-ZERO values, matching the other OUTPUT drains",
+  "drop_rationale": "An out-of-range value here is not an unmeasured value -- it is not a measurement at all. The event is DROPPED, not tokenised as :missing. Measured: emesis: max 2,000 mL vs a [0,4000] guard. 0 of 968 rows in this cohort. The guard is right; there is simply nothing here to catch."
+ },
+ "OUTPUT:226583": {
+  "scheme": "quantile_3way_zero",
+  "source_itemids": [
+   226583
+  ],
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "valid_range": [
+   0,
+   5000
+  ],
+  "valid_range_action": "drop",
+  "edges": [
+   200,
+   400
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "note": "Rectal tube output",
+  "measured": "890 cohort rows / 211 patients (4.2%). Non-zero tertiles 200/400; max 1,300 mL.",
+  "edges_note": "tertiles of the NON-ZERO values",
+  "drop_rationale": "An out-of-range value here is not an unmeasured value -- it is not a measurement at all. The event is DROPPED, not tokenised as :missing. Measured: rectal tube: max 1,300 mL vs [0,5000]. 0 of 890 rows."
+ },
+ "OUTPUT:226573": {
+  "scheme": "quantile_3way_zero",
+  "source_itemids": [
+   226573
+  ],
+  "zero_bin_rule": "value == 0 -> :low (folded into the low tier, not a separate bin)",
+  "valid_range": [
+   0,
+   5000
+  ],
+  "valid_range_action": "drop",
+  "edges": [
+   100,
+   250
+  ],
+  "labels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "extra_bins": [],
+  "note": "Gastric tube output",
+  "measured": "694 cohort rows / 166 patients (3.3%). Non-zero tertiles 100/250; max 2,500 mL.",
+  "edges_note": "tertiles of the NON-ZERO values",
+  "drop_rationale": "An out-of-range value here is not an unmeasured value -- it is not a measurement at all. The event is DROPPED, not tokenised as :missing. Measured: gastric tube: max 2,500 mL vs [0,5000]. 0 of 694 rows."
+ },
+ "VITAL:rhythm": {
+  "scheme": "categorical_parser",
+  "source_column": "rhythm",
+  "normalise": "NORM(s) = re.sub(r'\\s+', ' ', s.strip().upper())",
+  "edges": null,
+  "labels": [
+   "sinus_or_paced",
+   "abnormal"
+  ],
+  "extra_bins": [
+   "missing"
+  ],
+  "note": "Heart rhythm (ED)",
+  "value_parser_ordered": [
+   [
+    "missing",
+    "^\\d+\\s*/\\s*\\d+$"
+   ],
+   [
+    "missing",
+    "STEMI"
+   ],
+   [
+    "missing",
+    "^(LYING|SITTING|STANDING|AMBULATING|L ANKLE|R/A)$"
+   ],
+   [
+    "missing",
+    "^(REFUSED|N/A|REGULAR|IRREGULAR|RHYTHM|N|S|F|[.`\\-]|_+)$"
+   ],
+   [
+    "missing",
+    "^(PMR|PRM)$"
+   ],
+   [
+    "abnormal",
+    "V[\\s.\\-]*TACH|VENTRICULAR TACHY|\\bVT\\b|V[\\s.\\-]*FIB|VENTRICULAR FIB|\\bVF\\b|ASYSTOLE|IDIOVENTRIC"
+   ],
+   [
+    "abnormal",
+    "COMPLETE HEART BLOCK|COMPLETE HR BLOCK|\\bCHB\\b|HIGH DEGREE AV|HIGH GRADE AV|3RD AV|THIRD DEGREE"
+   ],
+   [
+    "abnormal",
+    "\\bA[\\s\\-]*FIB|AFIB|AFIIB|\\bAFI\\b|ATRIAL FIB|\\bA FLUTTER|AFLUTTER|ATRIAL FLUTTER|\\bAF\\b|\\bRAF\\b|\\bPAF\\b"
+   ],
+   [
+    "sinus_or_paced",
+    "SINUS|SINSU|\\bSR\\b|\\bNSR\\b|\\bSNR\\b|\\bNS\\b|\\bSIN\\b|\\bST\\b|STACH|\\bSB\\b|BRADYCARDIA|PACED|JUNCTIONAL"
+   ],
+   [
+    "abnormal",
+    "\\bSVT\\b|SUPRAVENT|AV BLOCK|\\bAVB\\b|HEART BLOCK|\\bHB\\b|WENKEBACH|BLOCK|\\bBBB\\b|LBBB|RBBB|BUNDLE|BIGEMINY|TRIGEMINY|\\bPVC|\\bPAC\\b|ECTOP|COUPLET"
+   ],
+   [
+    "missing",
+    ".*"
+   ]
+  ],
+  "parser_semantics": "FIRST MATCH WINS, on NORM(raw). re.search, not re.match -- the anchors that are needed are written into the patterns themselves.",
+  "parser_rationale": [
+   "a BLOOD PRESSURE typed into the rhythm cell (10 rows: 115/61, 151/96, 189/87 ...)",
+   "an infarct, not a rhythm -- and it contains 'ST', so it must be routed BEFORE the sinus rule",
+   "a BODY POSITION / cuff site typed into the rhythm cell (lying, standing, L ankle ...)",
+   "non-answers (refused, n/a, bare punctuation, single letters)",
+   "unknown abbreviation -- do NOT guess it into a clinical class",
+   "MALIGNANT, matched FIRST so 'PACED RHYTHM WITH VTACH RUNS' is not read as paced. The V is load-bearing: a bare `TACH` would swallow SINUS TACHYCARDIA (437 rows) and a bare `VENTRICULAR` would swallow VENTRICULAR PACED (4 rows). SVT is supraventricular -- not this.",
+   "a high-grade / complete block is an emergency and OVERRIDES the underlying sinus rhythm",
+   "AF / flutter is a definite rhythm diagnosis and BEATS sinus: 'ST/AFIB' and 'SINUS WITH PAF' are atrial fibrillation",
+   "the PRIMARY rhythm wins over an ectopy or conduction note tacked on to it: 'NSR WITH RARE PVC' and 'SR WITH RBBB' are sinus rhythms carrying an extra finding. \\bST\\b is word-bounded, so STEMI (routed above) cannot reach it.",
+   "everything else that IS an arrhythmia when it stands ALONE rather than on top of a sinus rhythm: SVT, AV block, bundle branch block, ectopy",
+   "not interpretable"
+  ],
+  "measured": "4,014 non-empty cohort rows / 1,233 patients (24.7%); the column is populated on only 4.9% of rows. Classified: sinus_or_paced 3,371 rows / 1,096 patients (21.9%); abnormal 610 / 195 (3.9%); missing 33 / 29. Every one of the 134 normalised distinct values was hand-audited -- see scripts/verify_rhythm_parser.py.",
+  "malignant_fold": "the 8 rows / 4 patients of VT / VF / non-sustained VT fold into `abnormal`. Under five patients is memorisation, not learning (the rule this project used to cut 29 diagnosis tokens). CHART:220048 KEEPS its isolated `malignant` class: the ICU charts those rhythms and gives the bin real support; the ED vitals table does not, because that patient is being resuscitated, not having his vitals written down."
+ }
+}

@@ -1,0 +1,39 @@
+# Patient-level and derived data (never commit)
+data/**
+!data/.gitkeep
+*.npy
+*.npz
+*.parquet
+*.feather
+
+# Model weights and training products (never commit)
+models/**
+!models/.gitkeep
+runs/**
+!runs/.gitkeep
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+wandb/
+
+# Logs and scheduler output
+*.out
+*.err
+slurm-*.out
+core
+gpucore.*
+
+# Python/editor state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store

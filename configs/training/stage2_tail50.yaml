@@ -1,0 +1,28 @@
+recipe:
+  name: stage2_tail50_two_view
+  stage: stage2
+  flags:
+    - dx_not_in_stream
+    - dt_next_token
+    - gate
+    - no_wandb
+  arguments:
+    sample_by: stay
+    block: 4096
+    max_bs: 64
+    token_budget: 4096
+    steps: 7000
+    warmup: 350
+    step_offset: 11000
+    lr: 0.00005
+    lambda_dt: 0.25
+    dx_pool: tied
+    dx_agg: mean
+    dx_pool_weight: 0.033
+    two_view_rho: 0.5
+    two_view_mode: tail
+    two_view_clamp_bucket: 32
+    eval_interval: 500
+    patience: 999
+    save_every: 2000
+    seed: 0

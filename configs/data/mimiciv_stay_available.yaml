@@ -1,0 +1,11 @@
+data:
+  frame_dir: frame_available_stay
+  frame: frame_stay.npy
+  index: stay_index.npz
+  vocab: labels_v9_stay.csv
+  metadata: frame_meta.json
+  trajectory_unit: hospital_stay
+  split_unit: subject_id
+  clinical_time_policy: available_time
+  validation_status: recommended_new_experiments_not_benchmark_equivalent
+  contains_patient_data: true

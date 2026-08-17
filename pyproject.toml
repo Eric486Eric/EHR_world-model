@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ehr-world"
+version = "0.1.0"
+description = "A structured hospital-trajectory world model with continuous clinical time"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "EHR-World contributors"}]
+dependencies = [
+  "numpy>=1.26,<3",
+  "PyYAML>=6.0",
+  "safetensors>=0.4",
+  "torch>=2.7",
+  "transformers>=5.13,<6",
+]
+
+[project.optional-dependencies]
+logging = ["wandb>=0.17"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+ehr-world-train = "ehr_world.cli.train:main"
+ehr-world-pack-frame = "ehr_world.data.pack_frame:main"
+ehr-world-validate-frame = "ehr_world.data.validate_frame:main"
+ehr-world-semantic-init = "ehr_world.data.semantic_init:main"
+ehr-world-eval-generate = "ehr_world.evaluation.free_generation:main"
+ehr-world-eval-diagnosis = "ehr_world.evaluation.diagnosis:main"
+ehr-world-fit-readouts = "ehr_world.evaluation.fit_readouts:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

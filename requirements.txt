@@ -1,0 +1,6 @@
+# The validated environment used Python 3.12 and transformers 5.13.
+numpy>=1.26,<3
+PyYAML>=6.0
+safetensors>=0.4
+torch>=2.7
+transformers>=5.13,<6
